@@ -8,7 +8,7 @@ This project analyses the historical sales, identifies trend and seasonality, bu
 ## 2. Dataset
 - **Name:** Perrin Freres monthly champagne sales
 - **Period:** Jan 1964 - Sep 1972 (**105 monthly observations**)
-- **Source:** [ADD THE LINK WHERE YOU DOWNLOADED THE DATASET HERE]
+- **Source:** https://www.kaggle.com/datasets/selvalakshmir/perrin-freres-monthly-champagne-sales
 - **Files:** `sales.csv` (raw data), `clean_monthly_sales.csv` (after preprocessing)
 - **Columns:** `Date` (month), `Sales`
 - **Summary:** mean about 4,761; minimum 1,413; maximum 13,916.
