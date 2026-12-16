@@ -76,13 +76,9 @@ Differencing order **d = 1** was used for ARIMA and SARIMA.
 | Mar 1973 | 4,709 |
 
 ### Plots
-Save the notebook plots into an `images/` folder to show them here:
+Save the notebook plots into an images/ folder to show them here:
 
-![Historical sales](images/historical_sales.png)
-![Rolling average](images/rolling_average.png)
-![Decomposition](images/decomposition.png)
-![Actual vs predicted](images/actual_vs_predicted.png)
-![Future forecast](images/future_forecast.png)
+Historical sales Rolling average Decomposition Actual vs predicted Future forecast
 
 ## 6. Key Findings
 - **Strong seasonality:** sales peak every **November and December**. The IQR rule flags only Nov/Dec months, because the holiday peaks are much higher than the rest of the year. They are real seasonal peaks, not errors, so they were kept.
